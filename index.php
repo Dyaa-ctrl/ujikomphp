@@ -22,10 +22,8 @@
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
-           <?php
-          include 'menu.php'; 
-          ?>
-</ul>
+            <?php include 'menu.php'; ?>
+          </ul>
       </div>
     </div>
   </nav>
@@ -38,27 +36,27 @@
       <div class="text-center mb-4">
         <h2 class="fw-bold text-success d-inline-block" style="border-bottom: 2px solid #198754;">Berita</h2>
       </div>
-      <<?php
+      <?php
 $data = [
   [
     'icon' => 'https://img.icons8.com/plasticine/100/graduation-scroll.png',
     'title' => 'Kelulusan',
     'periode' => '2020-2025',
-    'link' => '#',
+    'link' => 'datkel2020-2025.php',
     'button' => 'Lihat Data Kelulusan'
   ],
   [
     'icon' => 'https://img.icons8.com/ios/50/student-center.png',
     'title' => 'Penerimaan',
     'periode' => '2020-2025',
-    'link' => '#',
+    'link' => 'penerimaan.php',
     'button' => 'Lihat Data Penerimaan'
   ],
   [
     'icon' => 'https://img.icons8.com/ios/100/student-female.png',
     'title' => 'Kelulusan',
     'periode' => '2015-2019',
-    'link' => '#',
+    'link' => 'datkel2015-2019.php',
     'button' => 'Lihat Data Kelulusan'
   ]
 ];

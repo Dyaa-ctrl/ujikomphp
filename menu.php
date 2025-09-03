@@ -4,6 +4,7 @@
                 ["title" => "Profil Sekolah", "link" => "profil.php"],
                 ["title" => "Ekstrakurikuler", "link" => "eskul.php"],
                 ["title" => "Galeri", "link" => "galeri.php"],
+                ["title" => "kontak", "link" => "kontak.php"],
               ];
               $current_page = basename($_SERVER['PHP_SELF']);
           ?>

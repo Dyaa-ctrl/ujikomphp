@@ -11,7 +11,9 @@
         </div>
         <div class="col-md-3 mb-3">
           <h6 class="fw-bold">Media Sosial</h6>
-          <p>Facebook | Instagram | YouTube</p>
+          <img width="50" height="50" src="https://img.icons8.com/color/144/facebook-new.png" alt="facebook-new"/>
+          <img width="50" height="50" src="https://img.icons8.com/color/48/instagram-new--v1.png" alt="instagram-new--v1"/>
+          <img width="50" height="50" src="https://img.icons8.com/color/48/youtube-play.png" alt="youtube-play"/>
         </div>
         <div class="col-md-3 mb-3">
           <h6 class="fw-bold">Link Eksternal</h6>

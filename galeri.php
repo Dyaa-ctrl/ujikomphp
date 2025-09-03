@@ -21,10 +21,10 @@
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
-           <?php
+          <?php
           include 'menu.php'; 
           ?>
-</ul>
+        </ul>
       </div>
     </div>
   </nav>
